@@ -16,7 +16,7 @@ import analyze_checker as analysis
 class CheckerTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.config = json.loads((ROOT / 'scripts/checker_study/study_config.json').read_text())
+        cls.config = json.loads((ROOT / 'scripts/checker_study/study_config.json').read_text(encoding='utf-8'))
         cls.data, cls.provenance = analysis.read_reviews(ROOT / 'examples/synthetic_checker_reviews.csv', cls.config)
 
     def test_synthetic_design(self):
@@ -52,11 +52,11 @@ class CheckerTests(unittest.TestCase):
     def test_inconsistent_detection_and_zero_duration_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp) / 'reviews.csv'; generate_checker(p)
-            with p.open(newline='') as handle:
+            with p.open(encoding='utf-8-sig', newline='') as handle:
                 reader = csv.DictReader(handle); fields = reader.fieldnames; records = list(reader)
             for field, value in [('detected', '99'), ('seconds', '0')]:
                 bad = [dict(r) for r in records]; bad[0][field] = value
-                with p.open('w', newline='') as handle:
+                with p.open('w', encoding='utf-8', newline='') as handle:
                     writer = csv.DictWriter(handle, fieldnames=fields); writer.writeheader(); writer.writerows(bad)
                 with self.assertRaises(ValueError):
                     analysis.read_reviews(p, self.config)

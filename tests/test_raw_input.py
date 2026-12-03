@@ -43,7 +43,7 @@ class RawInputTests(unittest.TestCase):
             save(source, rows)
             self.assertEqual(write_compatible_logs(source, root / 'logs'), 2)
             self.assertEqual(len(list((root / 'logs').glob('*.csv'))), 2)
-            mapping = json.loads((root / 'logs/raw_input_mapping.json').read_text())
+            mapping = json.loads((root / 'logs/raw_input_mapping.json').read_text(encoding='utf-8'))
             self.assertEqual(list(mapping.values()), ['A', 'B'])
 
     def test_raw_file_is_unchanged_and_temporary_files_are_cleaned(self):
@@ -70,7 +70,7 @@ class RawInputTests(unittest.TestCase):
     def test_invalid_header_or_conflicting_metadata_is_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             source = Path(tmp) / 'raw.csv'
-            source.write_text('unrecognized,columns\na,b\n')
+            source.write_text('unrecognized,columns\na,b\n', encoding='utf-8')
             with self.assertRaises(ValueError): read_raw_data(source)
             a = record('A', 'Plan Name', 'SYNTHETIC')
             b = record('A', 'Setup Beams', 'SYNTHETIC'); b[2] = '30'

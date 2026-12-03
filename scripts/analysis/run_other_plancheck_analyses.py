@@ -88,6 +88,7 @@ def run_script(script_name):
 
     env = os.environ.copy()
     env["MPLBACKEND"] = "Agg"
+    env["PYTHONUTF8"] = "1"
     env["PLANCHECK_LOG_FOLDER"] = LOG_DIR
     env["PLANCHECK_OUTPUT_FOLDER"] = ANALYSIS_DIR
 
@@ -98,7 +99,8 @@ def run_script(script_name):
         env=env,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
-        universal_newlines=True,
+        text=True,
+        encoding="utf-8",
     )
     elapsed = (datetime.now() - started).total_seconds()
 

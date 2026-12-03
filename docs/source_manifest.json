@@ -143,9 +143,10 @@
       "target": "scripts/analysis/run_other_plancheck_analyses.py",
       "source_sha256": "619cff885615bf55c3e5ceaf45d761a0688d8f383aeac994c79d133b2c28e7bf",
       "changes": [
-        "Direct raw-data entry description; updated entity-summary component name."
+        "Direct raw-data entry description; updated entity-summary component name.",
+        "Force UTF-8 for analysis child-process output and its capture; statistical calculations unchanged."
       ],
-      "packaged_sha256": "3f43041c50f7847d3718f62796452c1a2524e435dc367014b5f47d4cf67235d4",
+      "packaged_sha256": "a17b016cb3ca067c056fa49673c52660d7fe5b95514b68ffd23bb87f1ec1c147",
       "byte_identical_to_source": false
     },
     {

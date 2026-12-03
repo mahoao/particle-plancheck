@@ -17,6 +17,7 @@ def execute(script, *arguments, env=None):
     environment.setdefault('MPLBACKEND', 'Agg')
     environment.setdefault('MPLCONFIGDIR', str(Path(tempfile.gettempdir()) / 'plancheck_matplotlib'))
     environment['PYTHONDONTWRITEBYTECODE'] = '1'
+    environment['PYTHONUTF8'] = '1'
     if env:
         environment.update(env)
     subprocess.run([sys.executable, str(ROOT / script), *map(str, arguments)],

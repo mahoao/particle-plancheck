@@ -69,22 +69,22 @@ class PackageTests(unittest.TestCase):
     def test_generated_outputs_and_git_history_excluded(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / 'README.md').write_text('Synthetic test')
+            (root / 'README.md').write_text('Synthetic test', encoding='utf-8')
             for folder in ['output', '.git', '.venv', '__pycache__', 'data', 'input_logs', 'private_data']:
-                (root / folder).mkdir(); (root / folder / 'local.txt').write_text('local')
-            (root / 'raw_data.csv').write_text('local user input')
+                (root / folder).mkdir(); (root / folder / 'local.txt').write_text('local', encoding='utf-8')
+            (root / 'raw_data.csv').write_text('local user input', encoding='utf-8')
             self.assertEqual([p.relative_to(root).as_posix() for p in package_files(root)], ['README.md'])
 
     def test_undeclared_log_csv_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp); (root / 'docs').mkdir()
-            (root / 'docs/unreviewed.csv').write_text('Patient Name,Patient ID\nexample,example\n')
+            (root / 'docs/unreviewed.csv').write_text('Patient Name,Patient ID\nexample,example\n', encoding='utf-8')
             self.assertTrue(any('CSV is outside' in p for p in content_problems(root)))
 
     def test_metadata_is_explicitly_pending(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp); (root / 'config').mkdir()
-            (root / 'config/release_metadata.json').write_text(json.dumps({}))
+            (root / 'config/release_metadata.json').write_text(json.dumps({}), encoding='utf-8')
             pending = metadata_pending(root)
             self.assertIn('Final license decision and root LICENSE', pending)
             self.assertIn('Software contributor list', pending)

@@ -11,7 +11,7 @@
   "checks": {
     "clean_installation_passed": true,
     "dependency_consistency_passed": true,
-    "offline_tests_passed": 30,
+    "offline_tests_passed": 31,
     "synthetic_log_analysis_programs_passed": 16,
     "synthetic_checker_reviews_analyzed": 32,
     "source_components_verified": 23,
@@ -25,7 +25,10 @@
     "local_links_checked": 219,
     "archive_files": 87,
     "manifest_hashes_verified": 86,
-    "non_utf8_default_regression_passed": true
+    "non_utf8_default_regression_passed": true,
+    "full_suite_under_cp1252_default_passed": true,
+    "unicode_child_output_regression_passed": true,
+    "synthetic_demo_with_non_ascii_path_passed": true
   },
   "publication_blockers": [],
   "post_creation_tasks": [
@@ -49,9 +52,13 @@
       "windows-latest": "failure at publication metadata decoding"
     },
     "windows_error": "Default cp1252 decoding of UTF-8 metadata raised UnicodeDecodeError.",
-    "fix": "Explicit UTF-8 decoding of release metadata and citation text.",
+    "fix": "Explicit UTF-8 for offline text I/O and test data/configuration; UTF-8 Python child-process output and capture.",
     "local_non_utf8_regression_passed": true,
     "latest_fixed_source_status_url": "https://github.com/mahoao/particle-plancheck/actions",
-    "latest_fixed_source_status_note": "Consult the workflow run for the published commit; the local regression does not substitute for a hosted Windows run."
+    "latest_fixed_source_status_note": "Consult the workflow run for the published commit; the local regression does not substitute for a hosted Windows run.",
+    "latest_observed_run_url": "https://github.com/mahoao/particle-plancheck/actions/runs/47114969845",
+    "latest_observed_windows_error": "UTF-8 study configuration was read with the cp1252 default by the checker test setup.",
+    "local_full_suite_under_cp1252_passed": true,
+    "local_synthetic_demo_under_cp1252_passed": true
   }
 }

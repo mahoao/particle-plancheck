@@ -2,6 +2,7 @@
 
 ## 0.1.0 2026-12-03
 
+- Completed explicit UTF-8 text I/O across offline utilities and tests, including checker configuration and captured child-process output; verified 31 tests and the full synthetic demo under simulated cp1252 defaults and a non-ASCII output path.
 - Fixed Windows publication checks by explicitly decoding UTF-8 release metadata and citation text; added a regression test under a simulated cp1252 default.
 - Adopted BSD-3-Clause in the root LICENSE, both TPS source headers, citation metadata and English/Chinese documentation.
 - Kept the institutional copyright and ordered English/Chinese author names consistent across both primary modules.
