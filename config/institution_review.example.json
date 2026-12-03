@@ -1,0 +1,18 @@
+{
+  "description": "Review worksheet only; not loaded by the inherited GUI. Verify constants and conditions in the source before target-TPS validation.",
+  "institution_name": "Research and Development Center, Shanghai Proton and Heavy Ion Center",
+  "raystation_tested_version": "10B (target environment requires local verification)",
+  "scripting_runtime": "IronPython / Windows .NET",
+  "review_topics": [
+    "institutional naming conventions",
+    "imaging-system naming and CT metadata",
+    "machine and gantry applicability",
+    "proton and carbon-ion conditions",
+    "robustness thresholds",
+    "range-shifter applicability",
+    "beam-specific thresholds",
+    "export paths and access controls"
+  ],
+  "local_validation_record": "TO BE COMPLETED",
+  "institution_name_zh": "上海市质子重离子医院研发中心"
+}

@@ -1,0 +1,33 @@
+case,site,checker,method,seconds,seeded,detected,missed,missed_item
+C01,SYNTHETIC_SITE,Checker02,Manual,351,3,3,0,None
+C01,SYNTHETIC_SITE,Checker03,Manual,372,3,3,0,None
+C01,SYNTHETIC_SITE,Checker04,Tool-assisted,180,3,3,0,None
+C01,SYNTHETIC_SITE,Checker05,Tool-assisted,201,3,3,0,None
+C02,SYNTHETIC_SITE,Checker01,Manual,351,2,2,0,None
+C02,SYNTHETIC_SITE,Checker03,Manual,365,2,2,0,None
+C02,SYNTHETIC_SITE,Checker04,Tool-assisted,201,2,2,0,None
+C02,SYNTHETIC_SITE,Checker05,Tool-assisted,222,2,2,0,None
+C03,SYNTHETIC_SITE,Checker01,Manual,372,4,4,0,None
+C03,SYNTHETIC_SITE,Checker02,Manual,393,4,4,0,None
+C03,SYNTHETIC_SITE,Checker04,Tool-assisted,222,4,4,0,None
+C03,SYNTHETIC_SITE,Checker05,Tool-assisted,215,4,4,0,None
+C04,SYNTHETIC_SITE,Checker01,Manual,393,3,3,0,None
+C04,SYNTHETIC_SITE,Checker02,Manual,414,3,2,1,Synthetic rule example
+C04,SYNTHETIC_SITE,Checker03,Tool-assisted,222,3,3,0,None
+C04,SYNTHETIC_SITE,Checker05,Tool-assisted,236,3,3,0,None
+C05,SYNTHETIC_SITE,Checker02,Tool-assisted,222,2,2,0,None
+C05,SYNTHETIC_SITE,Checker03,Tool-assisted,243,2,2,0,None
+C05,SYNTHETIC_SITE,Checker04,Manual,449,2,2,0,None
+C05,SYNTHETIC_SITE,Checker05,Manual,442,2,1,1,Synthetic rule example
+C06,SYNTHETIC_SITE,Checker01,Tool-assisted,250,3,3,0,None
+C06,SYNTHETIC_SITE,Checker03,Tool-assisted,264,3,3,0,None
+C06,SYNTHETIC_SITE,Checker04,Manual,442,3,2,1,Synthetic rule example
+C06,SYNTHETIC_SITE,Checker05,Manual,463,3,3,0,None
+C07,SYNTHETIC_SITE,Checker01,Tool-assisted,271,4,4,0,None
+C07,SYNTHETIC_SITE,Checker02,Tool-assisted,264,4,4,0,None
+C07,SYNTHETIC_SITE,Checker04,Manual,463,4,4,0,None
+C07,SYNTHETIC_SITE,Checker05,Manual,484,4,4,0,None
+C08,SYNTHETIC_SITE,Checker01,Tool-assisted,264,2,2,0,None
+C08,SYNTHETIC_SITE,Checker02,Tool-assisted,285,2,2,0,None
+C08,SYNTHETIC_SITE,Checker03,Manual,491,2,2,0,None
+C08,SYNTHETIC_SITE,Checker05,Manual,505,2,2,0,None

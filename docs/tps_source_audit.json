@@ -1,0 +1,121 @@
+{
+  "audit_date": "2026-12-03",
+  "candidate_version": "0.1.0",
+  "scope": "Static source and package inspection; no execution in RayStation.",
+  "tps_scripts": {
+    "self check test11.6.py": {
+      "string_literals_checked": 845,
+      "unparsed_string_tokens": [],
+      "patterns": {
+        "unix_home_literal": {
+          "count": 0,
+          "lines": []
+        },
+        "windows_absolute_path": {
+          "count": 0,
+          "lines": []
+        },
+        "unc_network_path": {
+          "count": 0,
+          "lines": []
+        },
+        "email_literal": {
+          "count": 0,
+          "lines": []
+        },
+        "url_literal": {
+          "count": 0,
+          "lines": []
+        },
+        "ipv4_literal": {
+          "count": 0,
+          "lines": []
+        },
+        "long_numeric_identifier": {
+          "count": 0,
+          "lines": []
+        },
+        "private_key_literal": {
+          "count": 0,
+          "lines": []
+        }
+      },
+      "body_sha256": "82a7cd111e8f4809a482090b457afb9e4c8c58a3dfdf2aa060430bfdd2d9e883",
+      "runtime_changes": [
+        "_csv_escape quotes any field containing a double quote"
+      ],
+      "all_other_runtime_body_bytes_unchanged": true,
+      "attribution_header": "Recorded holder: Research and Development Center, Shanghai Proton and Heavy Ion Center; software authors in supplied order: Ying Xing, Shuran Yang, Yinxiangzi Sheng. License: BSD-3-Clause.",
+      "runtime_export_fields": [
+        "Patient name",
+        "Patient ID",
+        "Patient gender",
+        "Date of birth",
+        "Plan/beam-set identifiers",
+        "Operator ID in confirmed exports",
+        "Patient ID and optional operator ID in export filenames"
+      ]
+    },
+    "self check test11.7.py": {
+      "string_literals_checked": 864,
+      "unparsed_string_tokens": [],
+      "patterns": {
+        "unix_home_literal": {
+          "count": 0,
+          "lines": []
+        },
+        "windows_absolute_path": {
+          "count": 0,
+          "lines": []
+        },
+        "unc_network_path": {
+          "count": 0,
+          "lines": []
+        },
+        "email_literal": {
+          "count": 0,
+          "lines": []
+        },
+        "url_literal": {
+          "count": 0,
+          "lines": []
+        },
+        "ipv4_literal": {
+          "count": 0,
+          "lines": []
+        },
+        "long_numeric_identifier": {
+          "count": 0,
+          "lines": []
+        },
+        "private_key_literal": {
+          "count": 0,
+          "lines": []
+        }
+      },
+      "body_sha256": "47e5b1b733d68db7508ef50a169ccd545aa58a6e0e43a541eccc0914ebf8730d",
+      "runtime_changes": [
+        "_csv_escape quotes any field containing a double quote"
+      ],
+      "all_other_runtime_body_bytes_unchanged": true,
+      "attribution_header": "Recorded holder: Research and Development Center, Shanghai Proton and Heavy Ion Center; software authors in supplied order: Ying Xing, Shuran Yang, Yinxiangzi Sheng. License: BSD-3-Clause.",
+      "runtime_export_fields": [
+        "Patient name",
+        "Patient ID",
+        "Patient gender",
+        "Date of birth",
+        "Plan/beam-set identifiers",
+        "Operator ID in confirmed exports",
+        "Patient ID and optional operator ID in export filenames"
+      ]
+    }
+  },
+  "attribution_status": "English copyright-holder wording and ordered author names are consistent across TPS headers, English documentation, citation and release metadata. Chinese documentation retains the supplied Chinese names. BSD-3-Clause is active in the root LICENSE and both TPS headers.",
+  "package_data_status": "Shipped data files are synthetic examples; no original clinical logs or checker workbook are included.",
+  "export_anonymization_implemented": false,
+  "runtime_export_status": "Clinical exports can contain patient identifiers and operator information in both rows and filenames. Filename sanitization only removes invalid filename characters.",
+  "limitations": [
+    "Pattern-based static checks do not certify absence of every possible sensitive institutional detail.",
+    "Institution-specific rules and machine/naming assumptions remain for functional transparency."
+  ]
+}

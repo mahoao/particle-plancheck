@@ -1,0 +1,39 @@
+Level,Item,Severity,Check Mode
+Basic Information,Patient Name,Clinical-Critical,Manual
+Basic Information,Patient ID,Clinical-Critical,Manual
+Basic Information,Patient Gender,Clinical-Critical,Manual
+Basic Information,Date of Birth,Clinical-Critical,Manual
+Plan-level,Plan Name,Administrative,Fully Automated
+Plan-level,CT Name,Administrative,Manual
+Plan-level,CT Date,Administrative,Manual
+Plan-level,Laser Points,Clinical-Critical,Fully Automated
+Plan-level,PV Points,Plan-Affecting,Fully Automated
+Plan-level,PV Points Name,Administrative,Semi-Automated
+Plan-level,CT-Stopping Power Ratio,Plan-Affecting,Semi-Automated
+Plan-level,Patient Position,Clinical-Critical,Fully Automated
+Plan-level,ROI over Max Points,Administrative,Semi-Automated
+Beam Set-level,Beam Set Name,Administrative,Fully Automated
+Beam Set-level,Modality,Clinical-Critical,Manual
+Beam Set-level,Dose Grid (mm),Plan-Affecting,Manual
+Beam Set-level,Gating,Clinical-Critical,Manual
+Beam Set-level,Target ROI,Clinical-Critical,Manual
+Beam Set-level,Prescribed Dose (Gy[RBE]),Clinical-Critical,Manual
+Beam Set-level,Number of Fractions,Clinical-Critical,Manual
+Beam Set-level,Dose per Fraction (Gy[RBE]),Clinical-Critical,Manual
+Beam Set-level,Setup Beams,Administrative,Fully Automated
+Beam Set-level,RO Density Uncertainty (%),Plan-Affecting,Fully Automated
+Beam Set-level,RO Position Uncertainty (cm),Plan-Affecting,Semi-Automated
+Beam Set-level,Robust Optimization ROI,Plan-Affecting,Semi-Automated
+Beam Set-level,Gantry Angle (deg),Clinical-Critical,Fully Automated
+Beam-level,Beam Name,Administrative,Display Only
+Beam-level,Beam Time,Administrative,Display Only
+Beam-level,Range Shifter (gantry-dependent),Clinical-Critical,Fully Automated
+Beam-level,Air Gap Min (cm),Plan-Affecting,Manual
+Beam-level,Snout Position (cm),Plan-Affecting,Fully Automated
+Beam-level,Couch Rotation Angle (deg),Clinical-Critical,Fully Automated
+Beam-level,Spot Tune ID,Clinical-Critical,Semi-Automated
+Beam-level,Spot Pattern,Plan-Affecting,Fully Automated
+Beam-level,Energy Layer Spacing,Plan-Affecting,Semi-Automated
+Beam-level,Spot Spacing,Plan-Affecting,Semi-Automated
+Beam-level,Target Margins (Lateral),Plan-Affecting,Semi-Automated
+Beam-level,Min Spot (10^6 NP/fx),Clinical-Critical,Fully Automated

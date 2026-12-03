@@ -1,0 +1,43 @@
+{
+  "verification_date": "2026-12-03",
+  "version": "0.1.0",
+  "source_upload_ready": true,
+  "license": {
+    "spdx_identifier": "BSD-3-Clause",
+    "root_license_present": true,
+    "standard_terms_match": true,
+    "copyright_and_authors_consistent": true
+  },
+  "checks": {
+    "clean_installation_passed": true,
+    "dependency_consistency_passed": true,
+    "offline_tests_passed": 29,
+    "synthetic_log_analysis_programs_passed": 16,
+    "synthetic_checker_reviews_analyzed": 32,
+    "source_components_verified": 23,
+    "citation_schema_passed": true,
+    "workflow_and_issue_yaml_parsed": true,
+    "action_release_references_verified": true,
+    "source_sensitive_pattern_check_passed": true,
+    "package_content_check_passed": true,
+    "final_python_bytes_match_tested_extraction": true,
+    "local_markdown_documents": 29,
+    "local_links_checked": 219,
+    "archive_files": 87,
+    "manifest_hashes_verified": 86
+  },
+  "publication_blockers": [],
+  "post_creation_tasks": [
+    "Optional: add a version DOI if a software archive is created."
+  ],
+  "not_executed_here": [
+    "GitHub-hosted Actions run",
+    "Target-RayStation GUI",
+    "Local clinical validation",
+    "Optional Word-report rendering"
+  ],
+  "archive_root": "plancheck_github/",
+  "upload_instruction": "Extract the ZIP and place the contents of plancheck_github/, including .github and .gitignore, at the GitHub repository root.",
+  "repository_url": "https://github.com/mahoao/particle-plancheck",
+  "repository_created_and_verified": true
+}

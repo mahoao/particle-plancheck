@@ -1,0 +1,64 @@
+{
+  "review_date": "2026-12-03",
+  "version": "0.1.0",
+  "scope": "Local review of supplied source components, their recorded originals, and separately installed direct dependencies.",
+  "ownership_basis": "The project maintainer supplied the institutional copyright holder and author list and selected BSD-3-Clause for this project.",
+  "original_source_hashes_verified": 23,
+  "included_source_hashes_verified": 23,
+  "conflicting_notices_found_in_supplied_originals": [],
+  "third_party_implementation_files_bundled": 0,
+  "external_dependencies": [
+    {
+      "package": "numpy",
+      "verified_version": "2.5.5",
+      "project_license": "BSD-3-Clause",
+      "evidence": "Installed distribution License-Expression metadata",
+      "bundled": false
+    },
+    {
+      "package": "pandas",
+      "verified_version": "2.3.3",
+      "project_license": "BSD-3-Clause",
+      "evidence": "Installed distribution License metadata",
+      "bundled": false
+    },
+    {
+      "package": "scipy",
+      "verified_version": "1.18.1",
+      "project_license": "BSD-3-Clause",
+      "evidence": "Installed distribution License metadata",
+      "bundled": false
+    },
+    {
+      "package": "statsmodels",
+      "verified_version": "0.15.0",
+      "project_license": "BSD-3-Clause",
+      "evidence": "Installed distribution License-Expression metadata",
+      "bundled": false
+    },
+    {
+      "package": "matplotlib",
+      "verified_version": "3.11.2",
+      "project_license": "Matplotlib license (based on the PSF license)",
+      "evidence": "Installed distribution License metadata",
+      "bundled": false
+    },
+    {
+      "package": "openpyxl",
+      "verified_version": "3.1.5",
+      "project_license": "MIT",
+      "evidence": "Installed distribution License metadata",
+      "bundled": false
+    },
+    {
+      "package": "python-docx",
+      "verified_version": "1.2.0",
+      "project_license": "MIT",
+      "evidence": "Installed distribution License metadata",
+      "bundled": false
+    }
+  ],
+  "vendor_components_bundled": false,
+  "source_manifest": "source_manifest.json",
+  "review_limits": "This is a local source/notice review based on the supplied materials, not an independent reconstruction of historical authorship."
+}

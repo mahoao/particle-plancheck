@@ -1,0 +1,181 @@
+{
+  "verification_date": "2026-12-03",
+  "candidate_version": "0.1.0",
+  "primary_modules": [
+    "TPS Auto Check",
+    "Data Analysis"
+  ],
+  "platform": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "python": "3.12.14"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5",
+    "python-docx": "1.2.0"
+  },
+  "offline_unit_tests": {
+    "passed": 29,
+    "failed": 0,
+    "tps_source_helper_tests": 6
+  },
+  "documentation_check": {
+    "markdown_documents": 29,
+    "local_links_checked": 219,
+    "problems": []
+  },
+  "synthetic_demo": {
+    "log_analysis_scripts": [
+      {
+        "script": "iteman.py",
+        "status": "OK"
+      },
+      {
+        "script": "log_entity_summary.py",
+        "status": "OK"
+      },
+      {
+        "script": "exetime.py",
+        "status": "OK"
+      },
+      {
+        "script": "itemanpc.py",
+        "status": "OK"
+      },
+      {
+        "script": "itemanpccom.py",
+        "status": "OK"
+      },
+      {
+        "script": "itemangatingcom.py",
+        "status": "OK"
+      },
+      {
+        "script": "itemrs.py",
+        "status": "OK"
+      },
+      {
+        "script": "modgateasso.py",
+        "status": "OK"
+      },
+      {
+        "script": "plancheck_master_inventory.py",
+        "status": "OK"
+      },
+      {
+        "script": "overall_pass_warn_fail_summary.py",
+        "status": "OK"
+      },
+      {
+        "script": "monthly_paad_trend.py",
+        "status": "OK"
+      },
+      {
+        "script": "weekly_paad_trend.py",
+        "status": "OK"
+      },
+      {
+        "script": "weekly_paad_sensitivity.py",
+        "status": "OK"
+      },
+      {
+        "script": "exeTime box.py",
+        "status": "OK"
+      },
+      {
+        "script": "paad fig.py",
+        "status": "OK"
+      },
+      {
+        "script": "fig5.py",
+        "status": "OK"
+      }
+    ],
+    "raw_log_records": 12,
+    "raw_item_evaluations": 444,
+    "checker_reviews": 32,
+    "all_inputs_are_synthetic": true,
+    "verified_candidate_version": "0.1.0",
+    "full_demo_passed_after_extraction": true
+  },
+  "source_verification": {
+    "included_source_components": 23,
+    "byte_identical_components": 14,
+    "offline_python_files_compiled": 33,
+    "tps_runtime_adjustment": "CSV quote-only field escaping in both source revisions",
+    "all_other_tps_runtime_body_bytes_unchanged": true
+  },
+  "tps_source_audit": "tps_source_audit.json",
+  "archive_extraction_check": {
+    "archive_files": 87,
+    "hashes_verified": 86,
+    "unit_tests_passed": 29,
+    "local_links_checked": 219,
+    "full_synthetic_demo_passed": true,
+    "extracted_execution_passed": true,
+    "content_check_passed": true,
+    "attribution_verified": true,
+    "final_python_bytes_match_tested_extraction": true,
+    "verification_scope": "Tests and full demonstration ran from an extracted package in a clean environment. Final archive Python bytes are identical; final documentation, citation, license, content gate and hashes were verified after extraction."
+  },
+  "environment_specific_checks": [
+    "Target-RayStation GUI execution",
+    "Local clinical validation",
+    "Optional Word-report rendering",
+    "GitHub-hosted workflow execution"
+  ],
+  "pending_metadata": [],
+  "attribution_update": {
+    "date": "2026-12-03",
+    "copyright_holder": "Research and Development Center, Shanghai Proton and Heavy Ion Center",
+    "software_authors": [
+      "Ying Xing",
+      "Shuran Yang",
+      "Yinxiangzi Sheng"
+    ],
+    "scope": "Consistent English/Chinese copyright and ordered authors; active BSD-3-Clause licensing. TPS runtime bodies and analysis algorithms unchanged from 0.1.0-rc.4.",
+    "citation_status": "CITATION.cff passed the official CFF 1.2.0 schema with structured author names and BSD-3-Clause licensing; repository URL and public release identifiers can be added after creation."
+  },
+  "license_update": {
+    "date": "2026-12-03",
+    "license": "BSD-3-Clause",
+    "license_file": "../LICENSE",
+    "selected_by": "Project maintainer"
+  },
+  "clean_installation": {
+    "requirements_file": "../requirements.txt",
+    "system_site_packages": false,
+    "user_site_enabled": false,
+    "pip_check_passed": true,
+    "isolated_environment_installation_passed": true
+  },
+  "post_creation_tasks": [
+    "Optional: add a version DOI if a software archive is created."
+  ],
+  "publication_metadata_check_passed": true,
+  "citation_schema_check": {
+    "schema": "CFF 1.2.0",
+    "passed": true,
+    "license": "BSD-3-Clause"
+  },
+  "workflow_static_check": {
+    "yaml_parsed": true,
+    "issue_template_yaml_parsed": true,
+    "matrix_platforms": [
+      "ubuntu-latest",
+      "windows-latest",
+      "macos-latest"
+    ],
+    "action_release_major_versions_verified": [
+      "actions/checkout@v7",
+      "actions/setup-python@v7"
+    ],
+    "github_hosted_execution_performed": false
+  },
+  "repository_url": "https://github.com/mahoao/particle-plancheck"
+}

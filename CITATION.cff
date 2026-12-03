@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this file."
+type: software
+title: "PlanCheck for Proton and Carbon-Ion Therapy"
+version: "0.1.0"
+license: "BSD-3-Clause"
+repository-code: "https://github.com/mahoao/particle-plancheck"
+authors:
+  - family-names: "Xing"
+    given-names: "Ying"
+  - family-names: "Yang"
+    given-names: "Shuran"
+  - family-names: "Sheng"
+    given-names: "Yinxiangzi"
+# Copyright holder: Research and Development Center, Shanghai Proton and Heavy Ion Center
+# Add the public release date and version DOI when available.

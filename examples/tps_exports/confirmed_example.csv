@@ -1,0 +1,16 @@
+﻿OperatorID,SYNTHETIC_OPERATOR
+ExportTime,2026-01-05 10:05:00
+ExecutionTimeSeconds,27.50
+TotalItems,6
+Passed,5
+Failed,1
+PassRate,83.33%
+FailRate,16.67%
+
+Item,Value,AutoResult,Result,Prompt
+Patient Name:,SYNTHETIC TPS EXAMPLE,WARN,PASS,Manual identity verification
+Patient ID:,SYNTHETIC_TPS001,WARN,PASS,Manual identity verification
+Plan Name:,Ray_SYNTHETIC_TPS,PASS,PASS,
+CT-Stopping Power Ratio,SYNTHETIC_IMAGING_SYSTEM,WARN,PASS,Synthetic contextual review prompt
+Setup Beams:,SYNTHETIC_SETUP,FAIL,FAIL,Synthetic automated mismatch
+Spot Tune ID:,P_SYNTHETIC,PASS,PASS,

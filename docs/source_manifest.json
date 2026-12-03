@@ -1,0 +1,210 @@
+{
+  "schema_version": 2,
+  "note": "Source and package hashes identify the included software components.",
+  "files": [
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/beamset_log_dedup_stats.py",
+      "target": "scripts/analysis/log_entity_summary.py",
+      "source_sha256": "043c4262d46405c37ae42de04a1deb5c3f53a6f0343850cf2940dcc4b5ce6113",
+      "changes": [
+        "Renamed component and clarified the descriptive-summary header."
+      ],
+      "packaged_sha256": "3f3cc3d067525651d993a68f7fae6e3894f9f001c429023f70d28d7859f1fa5e",
+      "byte_identical_to_source": false
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/exeTime box.py",
+      "target": "scripts/analysis/exeTime box.py",
+      "source_sha256": "c83c3e87cf8a77cfdbb1d1c0e82e179a670b64e82bff84075bd4e14e577de88c",
+      "changes": [
+        "Used tick_labels for current Matplotlib compatibility."
+      ],
+      "packaged_sha256": "288d8cf481284bc0f2e97ccb9aaeb17795d446e9ed081a9a27f3aebe80f94d31",
+      "byte_identical_to_source": false
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/exetime.py",
+      "target": "scripts/analysis/exetime.py",
+      "source_sha256": "838421728f5bea2b016c944c1bb0ddcc4ee6116db89ef28920270003c3287266",
+      "changes": [],
+      "packaged_sha256": "838421728f5bea2b016c944c1bb0ddcc4ee6116db89ef28920270003c3287266",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/fig5.py",
+      "target": "scripts/analysis/fig5.py",
+      "source_sha256": "d5cf182482236ad5fa4ece10969e87b85037026df252d4b2ab71cc47766d99f6",
+      "changes": [],
+      "packaged_sha256": "d5cf182482236ad5fa4ece10969e87b85037026df252d4b2ab71cc47766d99f6",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/iteman.py",
+      "target": "scripts/analysis/iteman.py",
+      "source_sha256": "cf5aa6b88963d7b49913076bdc1eecd10d5bca8d968732680d2f7a70bbf476e6",
+      "changes": [],
+      "packaged_sha256": "cf5aa6b88963d7b49913076bdc1eecd10d5bca8d968732680d2f7a70bbf476e6",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/itemangatingcom.py",
+      "target": "scripts/analysis/itemangatingcom.py",
+      "source_sha256": "c68d15a41a5296f12a31dda94f1d66cf5858fd087a94041f644ea2e1965c741c",
+      "changes": [],
+      "packaged_sha256": "c68d15a41a5296f12a31dda94f1d66cf5858fd087a94041f644ea2e1965c741c",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/itemanpc.py",
+      "target": "scripts/analysis/itemanpc.py",
+      "source_sha256": "7de2709e73462e9a4fe821ce6af264e8d86b3f4dcedde861e30c81b5992e78ef",
+      "changes": [],
+      "packaged_sha256": "7de2709e73462e9a4fe821ce6af264e8d86b3f4dcedde861e30c81b5992e78ef",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/itemanpccom.py",
+      "target": "scripts/analysis/itemanpccom.py",
+      "source_sha256": "f51c139328684ed7aa87c74f84966f0561e4a2705d990a35c66911963b8a58bf",
+      "changes": [],
+      "packaged_sha256": "f51c139328684ed7aa87c74f84966f0561e4a2705d990a35c66911963b8a58bf",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/itemrs.py",
+      "target": "scripts/analysis/itemrs.py",
+      "source_sha256": "0141a4e4a833223e541cddeb613f3d8c2a234dc8d747098ecc38397c257098a5",
+      "changes": [],
+      "packaged_sha256": "0141a4e4a833223e541cddeb613f3d8c2a234dc8d747098ecc38397c257098a5",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/modgateasso.py",
+      "target": "scripts/analysis/modgateasso.py",
+      "source_sha256": "9ca5a41910335d05a57fb7b5549f410c214ac02a1c275008aa810b3bebde0e5f",
+      "changes": [],
+      "packaged_sha256": "9ca5a41910335d05a57fb7b5549f410c214ac02a1c275008aa810b3bebde0e5f",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/monthly_paad_trend.py",
+      "target": "scripts/analysis/monthly_paad_trend.py",
+      "source_sha256": "acfe4f6de09d52b782f8d763455344cabc8a57880b92996596f451a6d3925862",
+      "changes": [
+        "Updated the input description."
+      ],
+      "packaged_sha256": "a52c353713e98ab40d73c6b1dc4ab0d15843fc72a75132ee3d142885e6177c57",
+      "byte_identical_to_source": false
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/overall_pass_warn_fail_summary.py",
+      "target": "scripts/analysis/overall_pass_warn_fail_summary.py",
+      "source_sha256": "08d81fb4a32f1be2e136198e7f2257390639666a2559cd506e385364efcaae65",
+      "changes": [],
+      "packaged_sha256": "08d81fb4a32f1be2e136198e7f2257390639666a2559cd506e385364efcaae65",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/paad fig.py",
+      "target": "scripts/analysis/paad fig.py",
+      "source_sha256": "4e55662e1f18cf14482e5f85d73ca1508a7f09e68722ef3c23858ccef201ee97",
+      "changes": [],
+      "packaged_sha256": "4e55662e1f18cf14482e5f85d73ca1508a7f09e68722ef3c23858ccef201ee97",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/plancheck_item_filters.py",
+      "target": "scripts/analysis/plancheck_item_filters.py",
+      "source_sha256": "a3afacee85cdad11e47eb5d32fae1af8117b3710aca101ebd5f6c957cd43ea9d",
+      "changes": [
+        "Clarified an item-metric comment; executable definitions unchanged."
+      ],
+      "packaged_sha256": "dfcfa8d0c0575b02edaea23f1a6a9ca69e72c78641c7f8be192d2fdfcd693ef6",
+      "byte_identical_to_source": false
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/plancheck_master_inventory.py",
+      "target": "scripts/analysis/plancheck_master_inventory.py",
+      "source_sha256": "228830b1d664f600359e84749184072cc7df60ba57d081f7be4f8c7a3516b2bb",
+      "changes": [],
+      "packaged_sha256": "228830b1d664f600359e84749184072cc7df60ba57d081f7be4f8c7a3516b2bb",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/radiotherapy_plan_workflow.py",
+      "target": "scripts/analysis/radiotherapy_plan_workflow.py",
+      "source_sha256": "b853077f8373853197aa2775cb01d4e32117748bdef6f2478b471e1a72e8dfe7",
+      "changes": [],
+      "packaged_sha256": "b853077f8373853197aa2775cb01d4e32117748bdef6f2478b471e1a72e8dfe7",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/run_other_plancheck_analyses.py",
+      "target": "scripts/analysis/run_other_plancheck_analyses.py",
+      "source_sha256": "619cff885615bf55c3e5ceaf45d761a0688d8f383aeac994c79d133b2c28e7bf",
+      "changes": [
+        "Direct raw-data entry description; updated entity-summary component name."
+      ],
+      "packaged_sha256": "3f43041c50f7847d3718f62796452c1a2524e435dc367014b5f47d4cf67235d4",
+      "byte_identical_to_source": false
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/weekly_paad_sensitivity.py",
+      "target": "scripts/analysis/weekly_paad_sensitivity.py",
+      "source_sha256": "b0efcfa8c6cd783a2a30f9fff490cbe3c27871c5c1eabf9a63a77bf73a2e6340",
+      "changes": [],
+      "packaged_sha256": "b0efcfa8c6cd783a2a30f9fff490cbe3c27871c5c1eabf9a63a77bf73a2e6340",
+      "byte_identical_to_source": true
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/analysis/weekly_paad_trend.py",
+      "target": "scripts/analysis/weekly_paad_trend.py",
+      "source_sha256": "bdbbd6c6ee34842192f164c882f7237de000315fa8cc22fb2f5af5fc74fe7286",
+      "changes": [
+        "Updated the input description."
+      ],
+      "packaged_sha256": "0fde2bad324f699d193c2a4fa7170baa274629f78f6c39cbf78b685f42baab43",
+      "byte_identical_to_source": false
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/raystation/self check test11.6.py",
+      "target": "scripts/raystation/self check test11.6.py",
+      "source_sha256": "87f12c1cc743aed93040c1f79571c55141d0c3c98989272737a550928186b165",
+      "changes": [
+        "English copyright holder, ordered authors, active BSD-3-Clause license/SPDX and package-version header.",
+        "Fixed CSV quoting for fields containing a double quote; all other runtime-body bytes unchanged."
+      ],
+      "packaged_sha256": "5273ef4dbae1686d8c0122bcb7e6b0304245f842bf051495f483f57e8c9f0d14",
+      "byte_identical_to_source": false
+    },
+    {
+      "source": "plancheck_handoff_20261116/scripts/raystation/self check test11.7.py",
+      "target": "scripts/raystation/self check test11.7.py",
+      "source_sha256": "23c1b561747a59f0c160b36155e5ca6a816505e35ad1b949ce4b148c3da43207",
+      "changes": [
+        "English copyright holder, ordered authors, active BSD-3-Clause license/SPDX and package-version header.",
+        "Fixed CSV quoting for fields containing a double quote; all other runtime-body bytes unchanged."
+      ],
+      "packaged_sha256": "bbec09a45c3b8c781f4526670c9d56d86464ef49b6bb8fd0bc9c87752ec34f35",
+      "byte_identical_to_source": false
+    },
+    {
+      "source": "checker_analysis/analyze_checker.py",
+      "target": "scripts/checker_study/analyze_checker.py",
+      "source_sha256": "edd8a994b5ce07293a70f7b75f452c5b7e8b2d3a8b104367ffede4b85a8c449e",
+      "changes": [
+        "Added canonical checker CSV input and explicit input/baseline arguments; statistical calculations retained."
+      ],
+      "packaged_sha256": "b7e89529d7fbe3ba9a3ef7e1a6ae464449d5ea74d4301a552317b8e22e49cd52",
+      "byte_identical_to_source": false
+    },
+    {
+      "source": "checker_analysis/output_tools.py",
+      "target": "scripts/checker_study/output_tools.py",
+      "source_sha256": "5472ba874630853b62ac73d7df24b39efa8f1cb1a87a05391d60e3ccc2d100ed",
+      "changes": [],
+      "packaged_sha256": "5472ba874630853b62ac73d7df24b39efa8f1cb1a87a05391d60e3ccc2d100ed",
+      "byte_identical_to_source": true
+    }
+  ]
+}

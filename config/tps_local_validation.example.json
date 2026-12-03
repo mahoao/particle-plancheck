@@ -1,0 +1,175 @@
+{
+  "description": "Blank target-TPS verification record; fill with actual observations. This file is not loaded by the GUI.",
+  "environment": {
+    "raystation_build": "TO BE RECORDED",
+    "ironpython_runtime": "TO BE RECORDED",
+    "windows_environment": "TO BE RECORDED",
+    "script_revision": "11.7",
+    "script_sha256": "TO BE RECORDED",
+    "local_rule_changes": "TO BE RECORDED"
+  },
+  "intended_use": "TO BE RECORDED",
+  "scenarios": [
+    {
+      "scenario": "startup_context",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "plan_beamset_choices",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "proton_branch",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "carbon_branch",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "manual_decision",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "automatic_pass_fail",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "semi_automatic_warn",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "threshold_edges",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "missing_property",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "optional_contour_check",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "print_decision_completeness",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "automatic_export",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "confirmed_export",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "export_escaping",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "export_failure",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    },
+    {
+      "scenario": "refresh_after_change",
+      "synthetic_case_label": "",
+      "expected_outcome": "",
+      "observed_outcome": "",
+      "passed": null,
+      "evidence_location": "",
+      "assessor": "",
+      "disposition": ""
+    }
+  ],
+  "local_review_status": "NOT YET RECORDED"
+}

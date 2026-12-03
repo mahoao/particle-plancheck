@@ -1,0 +1,22 @@
+{
+  "candidate_version": "0.1.0",
+  "copyright_holder": "Research and Development Center, Shanghai Proton and Heavy Ion Center",
+  "software_authors": [
+    "Ying Xing",
+    "Shuran Yang",
+    "Yinxiangzi Sheng"
+  ],
+  "license_confirmed": true,
+  "third_party_provenance_reviewed": true,
+  "repository_url": "https://github.com/mahoao/particle-plancheck",
+  "version_doi": "",
+  "copyright_holder_zh": "上海市质子重离子医院研发中心",
+  "software_authors_zh": [
+    "邢影",
+    "杨舒然",
+    "盛尹祥子"
+  ],
+  "license": "BSD-3-Clause",
+  "license_decision_date": "2026-12-03",
+  "provenance_review": "docs/provenance_review.json"
+}

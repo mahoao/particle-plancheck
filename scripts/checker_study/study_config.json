@@ -1,0 +1,19 @@
+{
+  "sheet_name": "审核结果",
+  "expected_reviews": 32,
+  "expected_cases": 8,
+  "expected_checkers": 5,
+  "expected_distinct_seeded_errors": 23,
+  "reviews_per_case_per_method": 2,
+  "random_seed": 20261116,
+  "site_translations": {
+    "头部A": "Head",
+    "头部B": "Head",
+    "乳腺": "Breast",
+    "肺": "Lung",
+    "前列腺": "Prostate",
+    "四肢": "Extremity",
+    "胰腺": "Pancreas"
+  },
+  "description": "Design template matching the example study dimensions. Implementation facts must be documented separately for each study."
+}
