@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible problem using synthetic data only.
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Repository version, operating system, Python/TPS versions as applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic reproduction and expected behavior
+      description: Include invented data only. Do not upload clinical logs or identifiers.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true
