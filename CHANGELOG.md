@@ -2,6 +2,7 @@
 
 ## 0.1.0 2026-12-03
 
+- Fixed Windows publication checks by explicitly decoding UTF-8 release metadata and citation text; added a regression test under a simulated cp1252 default.
 - Adopted BSD-3-Clause in the root LICENSE, both TPS source headers, citation metadata and English/Chinese documentation.
 - Kept the institutional copyright and ordered English/Chinese author names consistent across both primary modules.
 - Documented local source provenance and separately installed third-party dependencies; no vendor runtime or dependency implementation is bundled.

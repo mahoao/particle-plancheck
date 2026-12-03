@@ -89,7 +89,7 @@ def content_problems(root=ROOT):
 
 def metadata_pending(root=ROOT):
     root = Path(root)
-    metadata = json.loads((root / 'config/release_metadata.json').read_text())
+    metadata = json.loads((root / 'config/release_metadata.json').read_text(encoding='utf-8'))
     pending = []
     holder = metadata.get('copyright_holder', '')
     if not holder or 'CONFIRMED' in holder or 'PLACEHOLDER' in holder:
@@ -107,7 +107,7 @@ def metadata_pending(root=ROOT):
     if repository_url and not re.fullmatch(r'https://github\.com/[^/\s]+/[^/\s]+/?', repository_url):
         pending.append('Valid GitHub repository URL')
     cff = root / 'CITATION.cff'
-    if not cff.is_file() or re.search('PLACEHOLDER|TO BE CONFIRMED', cff.read_text()):
+    if not cff.is_file() or re.search('PLACEHOLDER|TO BE CONFIRMED', cff.read_text(encoding='utf-8')):
         pending.append('Completed CITATION.cff')
     return pending
 

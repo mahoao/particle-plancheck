@@ -4,6 +4,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -38,6 +39,21 @@ class PackageTests(unittest.TestCase):
             root = Path(tmp)
             self.write_publication_metadata(root, 'https://example.org/source')
             self.assertIn('Valid GitHub repository URL', metadata_pending(root))
+
+    def test_utf8_metadata_and_citation_with_a_non_utf8_default(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.write_publication_metadata(root)
+            metadata_file = root / 'config/release_metadata.json'
+            metadata = json.loads(metadata_file.read_text(encoding='utf-8'))
+            metadata['copyright_holder_zh'] = '合成测试中心'
+            metadata_file.write_text(json.dumps(metadata, ensure_ascii=False), encoding='utf-8')
+            citation_file = root / 'CITATION.cff'
+            citation_file.write_text(citation_file.read_text(encoding='utf-8') +
+                                     '# 合成测试作者\n', encoding='utf-8')
+            with patch('pathlib.io.text_encoding',
+                       side_effect=lambda encoding, stacklevel=2: encoding or 'cp1252'):
+                self.assertEqual(metadata_pending(root), [])
 
     def test_tps_scripts_have_explicit_attribution_and_license_fields(self):
         scripts = list((ROOT / 'scripts/raystation').glob('*.py'))
