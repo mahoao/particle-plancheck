@@ -1,0 +1,25 @@
+# Controlled inputs and generated outputs
+/restricted_data/
+/private_data/
+/input_logs/
+/data/
+/raw_data.csv
+/output/
+/results/
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+# Clinical/binary data and local secrets
+*.dcm
+*.dicom
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.zip
+.env
+*.pem
+*.key
